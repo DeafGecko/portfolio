@@ -2,7 +2,7 @@
   "the-factory": {
     "title": "The Mills at Sugarcreek",
     "summary": "A venue operations app I built first as The Factory V1. I'm now redesigning it as V2 to make daily work simpler.",
-    "status": "V2 in development",
+    "status": "V2 development paused — V1 demo available",
     "tags": [
       "Astro",
       "React",
@@ -327,6 +327,43 @@
       {
         "heading": "What I would do next",
         "body": "Show a clear message on the card when GitHub refuses a request, instead of unknown.\n\nRun accessibility checks on this dashboard too. I have not done that yet, so I make no accessibility claims for it.\n\nCount failures over the last 20 runs, so flaky tests are easy to spot."
+      }
+    ]
+  },
+  "deaf-sign-roots": {
+    "title": "Deaf Sign Roots 2.0",
+    "summary": "A Deaf-first web app for Bible translators and trainers, designed around visual navigation, released story resources, and offline study.",
+    "status": "Demo in development — public demo coming soon",
+    "tags": [
+      "Vue 3",
+      "TypeScript",
+      "Pinia",
+      "IndexedDB",
+      "PWA"
+    ],
+    "image": "",
+    "websiteUrl": "",
+    "githubUrl": "",
+    "sections": [
+      {
+        "heading": "Overview",
+        "body": "Deaf Sign Roots 2.0 is a work-in-progress platform for Deaf Bible translation teams. I am designing and developing a browser-first experience that makes story resources easier to find and use."
+      },
+      {
+        "heading": "The problem",
+        "body": "Text-heavy interfaces and unreliable internet can make it difficult to find and study translation resources. The goal is to make important actions easy to understand visually."
+      },
+      {
+        "heading": "Design and engineering",
+        "body": "The project uses Vue 3, TypeScript, Vite, Tailwind CSS, Pinia and IndexedDB. The prototype supports visual and word-based navigation, role-based resource access, and saving up to 10 stories per device. Files cleared for offline use can open without internet; streamed videos still need a connection."
+      },
+      {
+        "heading": "Quality and next steps",
+        "body": "I use automated tests to check application logic, browser workflows and accessibility. Authentication, production readiness and testing with Deaf users remain priorities before release."
+      },
+      {
+        "heading": "Demo status",
+        "body": "This is an in-development case study, not a released application. A public demo is planned at deafsignroots.com/demo; the link will be enabled once the demo is available."
       }
     ]
   }
