@@ -16,7 +16,7 @@ const study = caseStudies[slug as keyof typeof caseStudies];
 
 <BaseLayout title={`${study.title} case study`} description={study.summary}>
   <main class="case-page">
-    <a class="back" href="/#works-section">← Back to all work</a>
+    <a class="back" href={["the-factory", "chromatique"].includes(slug!) ? "/#labs-section" : "/#works-section"}>{["the-factory", "chromatique"].includes(slug!) ? "← Back to Labs" : "← Back to all work"}</a>
 
     <p class="status">{study.status}</p>
     <h1>{study.title}</h1>
