@@ -3,10 +3,10 @@ import { existsSync } from "node:fs";
 import { join } from "node:path";
 import caseStudies from "../../src/data/caseStudies.json";
 
-const slugs = ["the-factory", "vantage", "showcard", "chromatique", "09labs"];
+const slugs = ["the-factory", "vantage", "showcard", "chromatique", "09labs", "kanso", "monolith", "quality-lab", "deaf-sign-roots"];
 
 describe("case study data", () => {
-  it("has the five case studies used on LinkedIn", () => {
+  it("has the expected case studies", () => {
     expect(Object.keys(caseStudies).sort()).toEqual([...slugs].sort());
   });
 

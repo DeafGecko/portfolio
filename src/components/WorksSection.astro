@@ -1,5 +1,6 @@
 ---
 import { FileSearch } from "lucide-react";
+import caseStudies from "../data/caseStudies.json";
 
 export interface CaseStudySection {
   heading: string;
@@ -56,7 +57,21 @@ const {
     {
       order: 1,
       featured: true,
-      eyebrow: "FEATURED PROJECT · V2 IN DEVELOPMENT",
+      eyebrow: "DEAF-FIRST PWA · DEMO IN DEVELOPMENT",
+      title: ["DEAF SIGN ROOTS 2.0"],
+      role: "Design engineering · Development",
+      category: "storyone",
+      summary: caseStudies["deaf-sign-roots"].summary,
+      tags: caseStudies["deaf-sign-roots"].tags,
+      caseStudyStatus: caseStudies["deaf-sign-roots"].status,
+      caseStudySections: caseStudies["deaf-sign-roots"].sections,
+      githubPrivate: true,
+      githubNote: "Private project repository",
+    },
+    {
+      hidden: true,
+      order: 1,
+      eyebrow: "V2 DEVELOPMENT PAUSED",
       title: ["THE MILLS"],
       role: "Development · Design Engineering",
       category: "factory",
@@ -159,7 +174,7 @@ const {
       ],
     },
     {
-      order: 4,
+      order: 3,
       featured: true,
       eyebrow: "VISUAL COMMUNICATION APP",
       title: ["SHOWCARD"],
@@ -211,6 +226,7 @@ const {
       ],
     },
     {
+      hidden: true,
       order: 3,
       eyebrow: "DESIGN TOKEN & CONTRAST ENGINE",
       title: ["CHROMATIQUE"],
@@ -322,7 +338,7 @@ const {
       ],
     },
     {
-      order: 5,
+      order: 4,
       eyebrow: "EXPENSE TRACKING · IN PROGRESS",
       title: ["FLUVIO"],
       role: "Developer (in progress)",
